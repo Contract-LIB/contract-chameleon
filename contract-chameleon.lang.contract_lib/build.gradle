@@ -59,10 +59,6 @@ tasks.register('runAntlr4', JavaExec) {
             "-Xexact-output-dir", "-o", "$buildDir/generated-src/antlr4/main/org/contract_lib/lang/contract_lib/antlr4parser",
             "-package", "org.contract_lib.lang.contract_lib.antlr4parser",
             "src/main/antlr4/ContractLIB.g4"]
-    //doFirst {
-    //    file("$buildDir/generated-src/antlr4/main/org/contractlib/antlr4parser").mkdirs()
-    //    println("create $antlr4Output")
-    //}
 }
 
 tasks.withType(JavaCompile).configureEach {

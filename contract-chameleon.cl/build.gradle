@@ -14,6 +14,8 @@ repositories {
 
 dependencies {
     implementation project(":contract-chameleon.core")
+    runtimeOnly project(":contract-chameleon.lang.contract_lib")
+    runtimeOnly project(":contract-chameleon.lang.contract_lib.tools")
   
     implementation 'info.picocli:picocli:4.7.7'
     annotationProcessor 'info.picocli:picocli-codegen:4.7.7'
